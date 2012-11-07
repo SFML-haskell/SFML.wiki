@@ -88,6 +88,7 @@ Inside the HSSFML directory, simply run
 
 ```
 cd demos
+cabal configure
 cabal build
 ```
 
