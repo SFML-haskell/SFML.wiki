@@ -70,4 +70,14 @@ cabal install --extra-lib-dirs=/path/to/CSFML/lib --extra-include-dirs=/path/to/
 
 if you managed to compile CSFML without configuring any paths.
 
+### Building HSSFML Demos
+
+Inside the HSSFML directory, simply run
+
+```
+cd demos
+cabal configure
+cabal build
+```
+
 [0]: http://sfmlcoder.wordpress.com/2011/08/16/building-sfml-2-0-with-make-for-gcc/
