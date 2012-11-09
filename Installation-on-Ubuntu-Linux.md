@@ -42,7 +42,7 @@ git clone https://github.com/LaurentGomila/CSFML.git
 cd CSFML
 mkdir cmake
 cp -r /path/to/SFML/cmake/Modules cmake
-make
+make -DSFML_INCLUDE_DIR=/path/to/SFML/include -DSFML_ROOT=/path/to/SFML
 ```
 
 Now copy the CSFML libraries where the C compiler can find them as you did for the SFML ones.
