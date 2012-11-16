@@ -48,6 +48,8 @@ devenv SFML.sln /Build Release
 
 Copy files in *C:\Users\jeanne\sdk\SFML\lib\Release* to *C:\Users\jeanne\lib*.
 
+Copy DLLs in "C:\Users\jeanne\sdk\SFML\extlibs\bin\x86" to "C:\Users\jeanne\lib" (or extlibs\bin\x64 if you're building for 64-bit systems).
+
 ### Building CSFML
 
 **git clone** *https://github.com/LaurentGomila/CSFML.git* into *C:\Users\jeanne\sdk\CSFML*.
