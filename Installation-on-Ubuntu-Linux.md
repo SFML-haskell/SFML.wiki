@@ -17,7 +17,7 @@ cmake .
 make
 ```
 
-Now place the include files libraries where the C compiler can find them. One can go about this in several different ways, including:
+Now place the library files in *lib/* where the C compiler can find them. One can go about this in several different ways, including:
 
 a. System-wide installation
 
@@ -25,11 +25,9 @@ a. System-wide installation
 sudo make install
 ```
 
-b. Copy the include files to some directory such as $HOME/include, and set the C_INCLUDE_PATH and CPLUS_INCLUDE_PATH env variables appropriately. Then
+b. Copy the libraries to some directory such as *$HOME/lib*, and set the LD_LIBRARY_PATH and LIBRARY_PATH env variables appropriately.
 
-b1. Copy the libraries to some directory such as $HOME/lib, and set the LD_LIBRARY_PATH and LIBRARY_PATH env variables appropriately.
-
-b2. Add the path to the library files to /etc/ld.so.conf and then run
+c. Add the path to the library files to */etc/ld.so.conf* and then run
 
 ```
 sudo ldconfig
@@ -46,7 +44,19 @@ cmake . -DSFML_INCLUDE_DIR=/path/to/SFML/include -DSFML_ROOT=/path/to/SFML
 make
 ```
 
-Now copy the CSFML libraries where the C compiler can find them as you did for the SFML ones.
+**Note**: the cmake command only worked when using absolute paths on my box.
+
+Now copy the CSFML headers in *include/CSFML* where the C compiler can find them. Again, several options:
+
+a. System-wide installation
+
+```
+sudo make install
+```
+
+b. Copy (or link) *include/CSFML* to say, *$HOME/include*, and set the C_INCLUDE_PATH env variable accordingly.
+
+Finally copy libraries in *lib/* where the C compiler can find them as you did for the SFML ones.
 
 ### Building HSSFML
 
@@ -77,8 +87,7 @@ Inside the HSSFML directory, simply run
 
 ```
 cd demos
-cabal configure
-cabal build
+cabal install
 ```
 
 [0]: http://sfmlcoder.wordpress.com/2011/08/16/building-sfml-2-0-with-make-for-gcc/
