@@ -90,8 +90,7 @@ Inside the HSSFML directory, simply run
 
 ```
 cd demos
-cabal configure
-cabal build
+cabal install
 ```
 
 [0]: http://cmake.org
