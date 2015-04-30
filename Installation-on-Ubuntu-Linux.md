@@ -36,7 +36,7 @@ sudo ldconfig
 ### Building CSFML
 
 ```
-git clone https://github.com/LaurentGomila/CSFML.git
+git clone https://github.com/SFML/CSFML.git
 cd CSFML
 mkdir cmake
 cp -r /path/to/SFML/cmake/Modules cmake
