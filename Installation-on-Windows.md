@@ -52,7 +52,7 @@ Copy DLLs in "C:\Users\jeanne\sdk\SFML\extlibs\bin\x86" to "C:\Users\jeanne\lib"
 
 ### Building CSFML
 
-**git clone** *https://github.com/LaurentGomila/CSFML.git* into *C:\Users\jeanne\sdk\CSFML*.
+**git clone** *https://github.com/SFML/CSFML.git* into *C:\Users\jeanne\sdk\CSFML*.
 
 Copy *C:\Users\jeanne\sdk\SFML\cmake\Modules* to *C:\Users\jeanne\sdk\CSFML\cmake* (create the *cmake* directory if necessary).
 
